@@ -1,5 +1,9 @@
 # Changelog
 
+## v1.8.5
+
+See the [full EveryList release notes](https://github.com/brianramseyau/EveryList/releases/tag/v1.8.5).
+
 ## v1.8.4
 
 See the [full EveryList release notes](https://github.com/brianramseyau/EveryList/releases/tag/v1.8.4).
